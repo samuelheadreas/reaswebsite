@@ -3,22 +3,767 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>standard-spark-landing</title>
-    <meta name="description" content="Lovable Generated Project" />
-    <meta name="author" content="Lovable" />
+    <title>Howe Park School | Primary Education in Shenley Brook End</title>
+    <meta
+      name="description"
+      content="Discover Howe Park School, a nurturing primary school in Shenley Brook End, Milton Keynes. Explore admissions, curriculum, and our vibrant community."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --green-900: #0f3d2e;
+        --green-800: #14513c;
+        --green-700: #1d6c4e;
+        --green-100: #e6f3ec;
+        --gold: #c6a054;
+        --stone: #f5f3ef;
+        --text: #1f2a32;
+        --muted: #506070;
+        --white: #ffffff;
+        --shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+      }
 
-    <meta property="og:title" content="standard-spark-landing" />
-    <meta property="og:description" content="Lovable Generated Project" />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+      * {
+        box-sizing: border-box;
+      }
 
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@lovable_dev" />
-    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+      body {
+        margin: 0;
+        font-family: 'Poppins', 'Inter', system-ui, -apple-system, sans-serif;
+        color: var(--text);
+        background: var(--stone);
+        line-height: 1.6;
+        min-height: 100vh;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      .page {
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+      }
+
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        backdrop-filter: blur(10px);
+        background: rgba(255, 255, 255, 0.9);
+        box-shadow: 0 1px 0 rgba(0, 0, 0, 0.04);
+      }
+
+      .info-bar {
+        background: var(--green-900);
+        color: var(--white);
+        font-size: 0.9rem;
+        padding: 0.45rem 5vw;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+      }
+
+      .info-bar span {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      nav {
+        padding: 0.9rem 5vw;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        font-weight: 700;
+        color: var(--green-900);
+      }
+
+      .brand-logo {
+        width: 88px;
+        height: auto;
+        display: block;
+        padding: 0.35rem;
+        background: var(--white);
+        border-radius: 16px;
+        box-shadow: var(--shadow);
+      }
+
+      .brand-logo.is-footer {
+        background: #ffffff12;
+        box-shadow: none;
+        border: 1px solid #ffffff20;
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+      }
+
+      .nav-links a {
+        padding: 0.65rem 0.9rem;
+        border-radius: 10px;
+        font-weight: 500;
+        color: var(--muted);
+        transition: all 0.2s ease;
+      }
+
+      .nav-links a:hover,
+      .nav-links a:focus-visible {
+        color: var(--green-900);
+        background: var(--green-100);
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.45rem;
+        border: none;
+        cursor: pointer;
+        border-radius: 12px;
+        padding: 0.75rem 1.1rem;
+        font-weight: 600;
+        transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+        text-decoration: none;
+      }
+
+      .btn-primary {
+        background: linear-gradient(135deg, #1d6c4e, #0f3d2e);
+        color: var(--white);
+        box-shadow: var(--shadow);
+      }
+
+      .btn-secondary {
+        background: var(--white);
+        color: var(--green-900);
+        border: 1px solid #dfe7df;
+      }
+
+      .btn:hover,
+      .btn:focus-visible {
+        transform: translateY(-1px);
+        box-shadow: 0 15px 30px rgba(15, 61, 46, 0.15);
+      }
+
+      .hero {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 2rem;
+        padding: 3rem 5vw 2.5rem;
+        align-items: center;
+        background: radial-gradient(circle at 20% 20%, #e6f3ec, transparent 30%),
+          radial-gradient(circle at 80% 0%, #d8e8ff, transparent 30%),
+          linear-gradient(135deg, #ffffff, #f8f6f1);
+        border-bottom: 1px solid #e6e6e6;
+      }
+
+      .hero-text h1 {
+        font-family: 'Playfair Display', 'Poppins', serif;
+        font-size: clamp(2.3rem, 3.8vw, 3.5rem);
+        margin: 0 0 1rem;
+        color: var(--green-900);
+        line-height: 1.15;
+      }
+
+      .highlight {
+        display: inline-block;
+        background: var(--green-100);
+        padding: 0.35rem 0.65rem;
+        border-radius: 50px;
+        color: var(--green-700);
+        font-weight: 600;
+        margin-bottom: 0.75rem;
+      }
+
+      .hero-text p {
+        max-width: 640px;
+        color: var(--muted);
+        margin-bottom: 1.25rem;
+        font-size: 1.05rem;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        align-items: center;
+        margin-bottom: 1.5rem;
+      }
+
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+        gap: 1rem;
+      }
+
+      .stat-card {
+        background: var(--white);
+        border-radius: 12px;
+        padding: 1rem;
+        box-shadow: var(--shadow);
+        border: 1px solid #e8efe8;
+      }
+
+      .stat-card h3 {
+        margin: 0;
+        color: var(--green-900);
+        font-size: 1.15rem;
+      }
+
+      .stat-card p {
+        margin: 0.35rem 0 0;
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      .hero-visual {
+        position: relative;
+        min-height: 320px;
+      }
+
+      .hero-visual img {
+        width: 100%;
+        border-radius: 20px;
+        box-shadow: var(--shadow);
+        object-fit: cover;
+        height: 100%;
+      }
+
+      .badge {
+        position: absolute;
+        top: 10%;
+        right: 10%;
+        background: rgba(15, 61, 46, 0.92);
+        color: var(--white);
+        padding: 1rem 1.25rem;
+        border-radius: 16px;
+        box-shadow: var(--shadow);
+        max-width: 240px;
+      }
+
+      .section {
+        padding: 3rem 5vw;
+      }
+
+      .section-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+        flex-wrap: wrap;
+        margin-bottom: 1.5rem;
+      }
+
+      .section h2 {
+        margin: 0;
+        color: var(--green-900);
+        font-family: 'Playfair Display', 'Poppins', serif;
+        font-size: clamp(1.6rem, 2.2vw, 2.1rem);
+      }
+
+      .grid {
+        display: grid;
+        gap: 1.25rem;
+      }
+
+      .grid.cards-3 {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      }
+
+      .card {
+        background: var(--white);
+        border-radius: 16px;
+        padding: 1.25rem;
+        border: 1px solid #e7ece7;
+        box-shadow: var(--shadow);
+      }
+
+      .card h3 {
+        margin: 0 0 0.5rem;
+        color: var(--green-900);
+      }
+
+      .card p {
+        margin: 0.35rem 0;
+        color: var(--muted);
+      }
+
+      .card small {
+        color: var(--green-700);
+        font-weight: 600;
+        letter-spacing: 0.01em;
+      }
+
+      .two-column {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1.5rem;
+        align-items: center;
+      }
+
+      .note {
+        background: var(--green-100);
+        border-left: 4px solid var(--green-700);
+        padding: 1rem 1.1rem;
+        border-radius: 12px;
+        color: var(--muted);
+        margin-top: 1rem;
+      }
+
+      .timeline {
+        display: grid;
+        gap: 0.75rem;
+      }
+
+      .timeline-item {
+        display: grid;
+        grid-template-columns: 60px 1fr;
+        gap: 0.75rem;
+        align-items: center;
+        background: var(--white);
+        padding: 0.85rem 1rem;
+        border-radius: 14px;
+        border: 1px solid #e7ece7;
+      }
+
+      .pill {
+        background: var(--green-100);
+        color: var(--green-700);
+        padding: 0.3rem 0.75rem;
+        border-radius: 999px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        display: inline-flex;
+        justify-content: center;
+      }
+
+      .quick-links {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 0.75rem;
+      }
+
+      .quick-links a {
+        background: var(--white);
+        border: 1px solid #e7ece7;
+        padding: 0.9rem 1rem;
+        border-radius: 12px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: var(--muted);
+        font-weight: 600;
+        transition: all 0.2s ease;
+      }
+
+      .quick-links a:hover,
+      .quick-links a:focus-visible {
+        color: var(--green-900);
+        border-color: var(--green-700);
+        transform: translateY(-2px);
+        box-shadow: var(--shadow);
+      }
+
+      .contact {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 1rem;
+      }
+
+      .contact-card {
+        padding: 1.1rem 1.25rem;
+        background: var(--white);
+        border-radius: 14px;
+        border: 1px solid #e7ece7;
+      }
+
+      footer {
+        background: var(--green-900);
+        color: var(--white);
+        padding: 2.2rem 5vw;
+        margin-top: auto;
+      }
+
+      footer .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 1.25rem;
+      }
+
+      footer a {
+        color: #dce6de;
+      }
+
+      .mobile-toggle {
+        display: none;
+        background: none;
+        border: 1px solid #d8e4d8;
+        padding: 0.5rem 0.65rem;
+        border-radius: 10px;
+      }
+
+      @media (max-width: 900px) {
+        .nav-links {
+          display: none;
+          position: absolute;
+          top: 100%;
+          right: 5vw;
+          background: var(--white);
+          padding: 0.75rem;
+          border-radius: 12px;
+          box-shadow: var(--shadow);
+          border: 1px solid #e6e6e6;
+          flex-direction: column;
+          align-items: flex-start;
+          min-width: 240px;
+        }
+
+        .nav-links.open {
+          display: flex;
+        }
+
+        .mobile-toggle {
+          display: inline-flex;
+        }
+
+        .hero {
+          padding-top: 2.5rem;
+        }
+      }
+    </style>
   </head>
-
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <div class="page">
+      <header>
+        <div class="info-bar">
+          <span>🌿 Inspiring excellence and kindness every day</span>
+          <span>📍 Howe Park, Shenley Brook End · 📞 01908 523 497</span>
+        </div>
+        <nav>
+          <div class="brand">
+            <img
+              class="brand-logo"
+              src="assets/howe-park-logo.svg"
+              alt="Howe Park School &amp; Nursery logo"
+            />
+            <div>
+              <div>Howe Park School</div>
+              <small style="color: var(--muted); font-weight: 500;">Primary · Milton Keynes</small>
+            </div>
+          </div>
+          <button class="mobile-toggle" aria-label="Toggle navigation" id="nav-toggle">☰</button>
+          <div class="nav-links" id="nav-links">
+            <a href="#welcome">Welcome</a>
+            <a href="#updates">News</a>
+            <a href="#admissions">Admissions</a>
+            <a href="#curriculum">Curriculum</a>
+            <a href="#events">Events</a>
+            <a href="#contact">Contact</a>
+            <a class="btn btn-primary" href="#visit">Arrange a visit</a>
+          </div>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <div class="hero-text">
+          <div class="highlight">A warm, high-achieving community school</div>
+          <h1>
+            Nurturing confident, curious learners at Howe Park School
+          </h1>
+          <p>
+            Located in the heart of Shenley Brook End, we combine inspiring teaching, calm spaces,
+            and rich experiences to ensure every child flourishes academically and personally.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#admissions">Start your admission</a>
+            <a class="btn btn-secondary" href="#curriculum">View our curriculum</a>
+          </div>
+          <div class="stats">
+            <div class="stat-card">
+              <h3>Outstanding pastoral care</h3>
+              <p>Small class feel, supportive staff, and a focus on wellbeing.</p>
+            </div>
+            <div class="stat-card">
+              <h3>Broad, creative curriculum</h3>
+              <p>Specialist teaching for music, outdoor learning, and sport.</p>
+            </div>
+            <div class="stat-card">
+              <h3>Thriving community</h3>
+              <p>Strong partnerships with families and local organisations.</p>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img
+            src="https://images.unsplash.com/photo-1598965675045-45c5e72d4f4f?auto=format&fit=crop&w=1200&q=80"
+            alt="Children learning together in a classroom"
+          />
+          <div class="badge">
+            <strong>Visit us</strong>
+            <p style="margin: 0.35rem 0 0; color: #d4eadc;">
+              Tours available every Tuesday and Thursday during term time.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="welcome">
+        <div class="two-column">
+          <div>
+            <div class="highlight">Welcome to Howe Park</div>
+            <h2>Calm, ambitious and caring</h2>
+            <p>
+              At Howe Park School, we believe children learn best when they feel safe, inspired, and
+              known. Our dedicated team delivers a knowledge-rich curriculum alongside a wide range
+              of clubs, trips, and enrichment to spark curiosity and confidence.
+            </p>
+            <div class="note">
+              "Pupils behave exceptionally well and are proud to belong to Howe Park School. They are
+              polite, welcoming and show respect to others." – recent parent feedback
+            </div>
+          </div>
+          <div class="grid cards-3">
+            <div class="card">
+              <small>Pastoral care</small>
+              <h3>Wellbeing first</h3>
+              <p>Daily check-ins, restorative practice, and mindful classrooms.</p>
+            </div>
+            <div class="card">
+              <small>Learning</small>
+              <h3>Reading at the heart</h3>
+              <p>Phonics success, rich library spaces, and author visits each term.</p>
+            </div>
+            <div class="card">
+              <small>Community</small>
+              <h3>Families included</h3>
+              <p>Workshops, open lessons, and a proactive PTA supporting school life.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="updates">
+        <div class="section-header">
+          <h2>Latest news & notices</h2>
+          <a class="btn btn-secondary" href="#">View all updates</a>
+        </div>
+        <div class="grid cards-3">
+          <div class="card">
+            <small>12 March</small>
+            <h3>Sport Relief fundraiser</h3>
+            <p>We raised over £2,000 through our fun run and thank every family for their support.</p>
+            <a href="#" class="btn btn-secondary" style="margin-top: 0.5rem;">Read more</a>
+          </div>
+          <div class="card">
+            <small>8 March</small>
+            <h3>World Book Day magic</h3>
+            <p>Children loved meeting author L. Thomas and sharing their incredible costumes.</p>
+            <a href="#" class="btn btn-secondary" style="margin-top: 0.5rem;">Photo gallery</a>
+          </div>
+          <div class="card">
+            <small>1 March</small>
+            <h3>Reception tours now open</h3>
+            <p>Book a morning tour to see our vibrant classrooms and outdoor learning spaces.</p>
+            <a href="#visit" class="btn btn-primary" style="margin-top: 0.5rem;">Arrange a visit</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="events" style="background: var(--white); border-top: 1px solid #e7ece7; border-bottom: 1px solid #e7ece7;">
+        <div class="section-header">
+          <h2>Upcoming events</h2>
+          <a class="btn btn-secondary" href="#">Download calendar</a>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="pill">18 Mar</div>
+            <div>
+              <strong>Year 3 forest school day</strong>
+              <p style="margin: 0.2rem 0 0; color: var(--muted);">Please bring outdoor clothing and a packed lunch.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="pill">20 Mar</div>
+            <div>
+              <strong>Parents' evening (online)</strong>
+              <p style="margin: 0.2rem 0 0; color: var(--muted);">Appointments available between 4pm and 7pm.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="pill">27 Mar</div>
+            <div>
+              <strong>End of term celebration assembly</strong>
+              <p style="margin: 0.2rem 0 0; color: var(--muted);">Join us as we celebrate achievements and house points.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="curriculum">
+        <div class="two-column">
+          <div>
+            <div class="highlight">Curriculum</div>
+            <h2>Curiosity-fuelled learning</h2>
+            <p>
+              From phonics to problem solving, art to athletics, our curriculum offers ambitious
+              knowledge alongside memorable experiences. Specialists lead music, languages, and PE,
+              while outdoor learning and computing are woven through each year group.
+            </p>
+            <div class="quick-links">
+              <a href="#">Curriculum overview <span>→</span></a>
+              <a href="#">Subject information <span>→</span></a>
+              <a href="#">Reading & phonics <span>→</span></a>
+              <a href="#">SEND & inclusion <span>→</span></a>
+              <a href="#">Clubs & enrichment <span>→</span></a>
+              <a href="#">Pupil leadership <span>→</span></a>
+            </div>
+          </div>
+          <div class="card">
+            <small>Headteacher's welcome</small>
+            <h3>"Every child shines here"</h3>
+            <p>
+              "We aim for every pupil to feel known, loved, and challenged. Howe Park's calm, joyful
+              atmosphere helps children take risks, try new things, and grow as thoughtful citizens."
+            </p>
+            <p style="color: var(--green-700); font-weight: 700;">Mrs. Sarah Wellington</p>
+            <p style="margin: 0; color: var(--muted);">Headteacher</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="admissions" style="background: var(--white); border-top: 1px solid #e7ece7;">
+        <div class="two-column">
+          <div>
+            <div class="highlight">Admissions</div>
+            <h2>Your journey to Howe Park</h2>
+            <p>
+              Whether you're applying for Reception or in-year places, we're here to guide you. Visit
+              us, explore our prospectus, and speak with our admissions team about spaces for your
+              child.
+            </p>
+            <div class="hero-actions" id="visit">
+              <a class="btn btn-primary" href="#">Download prospectus</a>
+              <a class="btn btn-secondary" href="#contact">Talk to us</a>
+            </div>
+          </div>
+          <div class="grid" style="gap: 0.75rem;">
+            <div class="timeline-item">
+              <div class="pill">Step 1</div>
+              <div>
+                <strong>Book a tour</strong>
+                <p style="margin: 0.2rem 0 0; color: var(--muted);">See our classrooms and outdoor spaces in action.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="pill">Step 2</div>
+              <div>
+                <strong>Submit application</strong>
+                <p style="margin: 0.2rem 0 0; color: var(--muted);">Follow Milton Keynes Council timelines and guidance.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="pill">Step 3</div>
+              <div>
+                <strong>Join our community</strong>
+                <p style="margin: 0.2rem 0 0; color: var(--muted);">Stay-and-play sessions and welcome meetings for families.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="section-header">
+          <h2>Contact & practical information</h2>
+          <a class="btn btn-secondary" href="mailto:enquiries@howeparkschool.co.uk">Email the office</a>
+        </div>
+        <div class="contact">
+          <div class="contact-card">
+            <h3>School office</h3>
+            <p>Howe Park School<br />Haddon, Howe Park<br />Shenley Brook End<br />Milton Keynes MK4 3RR</p>
+            <p>Tel: 01908 523 497<br />Email: enquiries@howeparkschool.co.uk</p>
+          </div>
+          <div class="contact-card">
+            <h3>Opening hours</h3>
+            <p>Office: 8:30am – 4:30pm (Mon–Fri)<br />Gates open: 8:40am | Learning starts: 8:55am</p>
+            <p>Breakfast Club from 7:45am · After-school Club until 6:00pm</p>
+          </div>
+          <div class="contact-card">
+            <h3>Safeguarding</h3>
+            <p>Designated Safeguarding Lead: Mrs S. Wellington<br />Deputy DSL: Miss S. Crookes</p>
+            <p>To raise a concern, please call the office and ask for the safeguarding lead.</p>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <div class="footer-grid">
+          <div>
+            <div class="brand" style="color: var(--white);">
+              <img
+                class="brand-logo is-footer"
+                src="assets/howe-park-logo.svg"
+                alt="Howe Park School &amp; Nursery logo"
+              />
+              <div>
+                <div style="font-weight: 700;">Howe Park School</div>
+                <small>Learning today for a brighter tomorrow</small>
+              </div>
+            </div>
+            <p style="color: #dce6de; margin-top: 0.75rem; max-width: 420px;">
+              Proud to serve families in Shenley Brook End and the surrounding communities with
+              ambition, care, and creativity.
+            </p>
+          </div>
+          <div>
+            <h4 style="margin: 0 0 0.5rem;">Explore</h4>
+            <div style="display: grid; gap: 0.35rem;">
+              <a href="#updates">News</a>
+              <a href="#curriculum">Curriculum</a>
+              <a href="#admissions">Admissions</a>
+              <a href="#events">Calendar</a>
+              <a href="#contact">Contact</a>
+            </div>
+          </div>
+          <div>
+            <h4 style="margin: 0 0 0.5rem;">Legal</h4>
+            <div style="display: grid; gap: 0.35rem;">
+              <a href="#">Policies</a>
+              <a href="#">Privacy Notice</a>
+              <a href="#">Ofsted report</a>
+            </div>
+          </div>
+        </div>
+        <p style="margin: 1.5rem 0 0; color: #dce6de;">© 2024 Howe Park School. All rights reserved.</p>
+      </footer>
+    </div>
+
+    <script>
+      const toggle = document.getElementById('nav-toggle');
+      const nav = document.getElementById('nav-links');
+      toggle?.addEventListener('click', () => nav.classList.toggle('open'));
+    </script>
   </body>
 </html>
