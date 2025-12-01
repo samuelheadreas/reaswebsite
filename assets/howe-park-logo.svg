@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 300" role="img" aria-labelledby="title desc">
+  <title id="title">Howe Park School &amp; Nursery logo</title>
+  <desc id="desc">Illustrated school building with green landscape and city skyline, featuring Howe Park School &amp; Nursery text and the motto A village feel in a city setting.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#d5e8ff" />
+      <stop offset="100%" stop-color="#e6f3ec" />
+    </linearGradient>
+    <linearGradient id="roof" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3a6d56" />
+      <stop offset="100%" stop-color="#0f3d2e" />
+    </linearGradient>
+    <linearGradient id="grass" x1="0%" x2="0%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#4ca86d" />
+      <stop offset="100%" stop-color="#2f8d53" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1a2d21" flood-opacity="0.2" />
+    </filter>
+  </defs>
+
+  <g transform="translate(20,12)">
+    <rect x="0" y="30" width="300" height="170" rx="90" fill="url(#sky)" />
+    <path d="M30 120 Q90 50 170 85 T280 90" fill="none" stroke="#9ac5ae" stroke-width="18" stroke-linecap="round" />
+    <path d="M50 125 Q130 70 190 90 T270 95" fill="none" stroke="#6aa182" stroke-width="10" stroke-linecap="round" />
+    <path d="M40 178 H280 V200 H40 Z" fill="url(#grass)" />
+
+    <g filter="url(#shadow)">
+      <path d="M70 150 L210 120 L210 182 H70 Z" fill="#f4f7fb" stroke="#d7e1e7" stroke-width="2" />
+      <rect x="210" y="132" width="70" height="50" fill="#c0d7ff" stroke="#9db7e6" stroke-width="2" />
+      <rect x="90" y="152" width="32" height="20" fill="#b9d9c7" stroke="#86b59a" stroke-width="2" />
+      <rect x="130" y="146" width="32" height="26" fill="#b9d9c7" stroke="#86b59a" stroke-width="2" />
+      <rect x="172" y="140" width="28" height="32" fill="#b9d9c7" stroke="#86b59a" stroke-width="2" />
+      <rect x="225" y="145" width="26" height="14" fill="#2f5c9a" />
+      <rect x="242" y="138" width="24" height="26" fill="#2f5c9a" />
+      <rect x="210" y="120" width="70" height="12" fill="#dfe8ef" />
+      <polygon points="64,150 212,118 284,125 212,140" fill="url(#roof)" />
+      <rect x="96" y="136" width="18" height="10" fill="#9ec3b0" />
+    </g>
+
+    <g fill="#6d8299" opacity="0.6">
+      <rect x="210" y="58" width="28" height="38" rx="4" />
+      <rect x="242" y="62" width="20" height="50" rx="4" />
+      <rect x="190" y="48" width="16" height="44" rx="4" />
+      <rect x="165" y="70" width="18" height="32" rx="4" />
+      <rect x="142" y="60" width="14" height="38" rx="4" />
+    </g>
+  </g>
+
+  <g transform="translate(10,188)">
+    <path d="M14 0 H306 a12 12 0 0 1 12 12 V72 a12 12 0 0 1 -12 12 H14 A12 12 0 0 1 2 72 V12 A12 12 0 0 1 14 0 Z" fill="#ffffff" stroke="#2d6ac9" stroke-width="4" />
+    <text x="170" y="38" text-anchor="middle" font-family="'Poppins', 'Arial Black', sans-serif" font-weight="700" font-size="20" fill="#2d6ac9" letter-spacing="0.5">HOWE PARK SCHOOL &amp; NURSERY</text>
+    <text x="170" y="62" text-anchor="middle" font-family="'Playfair Display', 'Georgia', serif" font-weight="600" font-size="16" fill="#b02d2d">A village feel in a city setting</text>
+  </g>
+</svg>
